@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LLM Fine-tuning Tools 对比 2026 - Unsloth vs Axolotl vs LoRA</title>
+    <meta name="description" content="2026 年 LLM Fine-tuning Tools 对比：Unsloth vs Axolotl vs LlamaFactory。No-code 微调平台完整分析。">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <span class="badge">2026 对比</span>
+            <h1>LLM Fine-tuning Tools</h1>
+            <p class="subtitle">Unsloth vs Axolotl vs LoRA</p>
+            <p class="tagline">本地模型训练 | 28/100 竞争程度 | 83/100 Trend Score</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h2>2026 LLM Fine-tuning Tools 对比</h2>
+            <p>LLM Fine-tuning 让开发者能够在本地微调 AI 模型，实现个性化部署。本文对比主流微调工具：Unsloth、Axolotl、LlamaFactory，帮助你选择最适合的方案。</p>
+        </section>
+
+        <section class="stats">
+            <h2>市场数据</h2>
+            <div class="stat-grid">
+                <div class="stat-card">
+                    <span class="stat-num">35k+</span>
+                    <span class="stat-label">Unsloth GitHub Stars</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">10k+</span>
+                    <span class="stat-label">Axolotl GitHub Stars</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">83/100</span>
+                    <span class="stat-label">Trend Score</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">28/100</span>
+                    <span class="stat-label">竞争程度</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="comparison">
+            <h2>工具对比</h2>
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>工具</th>
+                            <th>Stars</th>
+                            <th>类型</th>
+                            <th>No-Code UI</th>
+                            <th>VRAM 优化</th>
+                            <th>离线训练</th>
+                            <th>多模型支持</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Unsloth</strong></td>
+                            <td class="highlight">35k</td>
+                            <td>开源</td>
+                            <td>✅ Studio</td>
+                            <td>✅ 70% 节省</td>
+                            <td>✅ 100%</td>
+                            <td>500+</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Axolotl</strong></td>
+                            <td>10k</td>
+                            <td>开源</td>
+                            <td>❌</td>
+                            <td>✅</td>
+                            <td>✅</td>
+                            <td>100+</td>
+                        </tr>
+                        <tr>
+                            <td><strong>LlamaFactory</strong></td>
+                            <td>8k</td>
+                            <td>开源</td>
+                            <td>✅ Web UI</td>
+                            <td>✅</td>
+                            <td>✅</td>
+                            <td>100+</td>
+                        </tr>
+                        <tr>
+                            <td><strong>LoRAX</strong></td>
+                            <td>5k</td>
+                            <td>开源</td>
+                            <td>❌</td>
+                            <td>✅</td>
+                            <td>✅</td>
+                            <td>50+</td>
+                        </tr>
+                        <tr>
+                            <td><strong>mlc-llm</strong></td>
+                            <td>20k</td>
+                            <td>开源</td>
+                            <td>❌</td>
+                            <td>✅</td>
+                            <td>✅</td>
+                            <td>200+</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="features">
+            <h2>功能深度对比</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>Unsloth 特点</h3>
+                    <ul>
+                        <li>No-Code Web UI (Studio)</li>
+                        <li>2x 训练速度</li>
+                        <li>70% VRAM 节省</li>
+                        <li>从文档自动创建数据集</li>
+                        <li>500+ 模型支持</li>
+                        <li>100% 离线本地训练</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <h3>Axolotl 特点</h3>
+                    <ul>
+                        <li>YAML 配置驱动</li>
+                        <li>丰富的预训练支持</li>
+                        <li>多节点分布式训练</li>
+                        <li>DeepSpeed 集成</li>
+                        <li>FSDP 支持</li>
+                        <li>活跃社区</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <h3>LlamaFactory 特点</h3>
+                    <ul>
+                        <li>Web UI 可视化</li>
+                        <li>一键微调</li>
+                        <li>GRPO 训练支持</li>
+                        <li>模型导出便捷</li>
+                        <li>中文社区活跃</li>
+                        <li>免费开源</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <h3>LoRAX 特点</h3>
+                    <ul>
+                        <li>多 LoRA 动态加载</li>
+                        <li>推理时动态混合</li>
+                        <li>REST API</li>
+                        <li>高并发支持</li>
+                        <li>生产级稳定性</li>
+                        <li>轻量部署</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="use-cases">
+            <h2>适用场景</h2>
+            <div class="use-case-grid">
+                <div class="use-case-card">
+                    <h3>🚀 Unsloth</h3>
+                    <ul>
+                        <li>新手入门</li>
+                        <li>需要 No-Code UI</li>
+                        <li>VRAM 有限 (消费级 GPU)</li>
+                        <li>需要快速原型</li>
+                        <li>从文档自动建数据集</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <h3>⚙️ Axolotl</h3>
+                    <ul>
+                        <li>高级用户</li>
+                        <li>需要精细配置</li>
+                        <li>多节点训练</li>
+                        <li>研究用途</li>
+                        <li>自定义训练流程</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <h3>🎨 LlamaFactory</h3>
+                    <ul>
+                        <li>中文用户</li>
+                        <li>需要可视化界面</li>
+                        <li>需要 GRPO 训练</li>
+                        <li>快速模型评估</li>
+                        <li>需要模型导出</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <h3>🔄 LoRAX</h3>
+                    <ul>
+                        <li>生产环境部署</li>
+                        <li>多租户场景</li>
+                        <li>需要动态 LoRA 混合</li>
+                        <li>高并发推理</li>
+                        <li>REST API 需求</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="pricing">
+            <h2>定价对比</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card featured">
+                    <h3>Unsloth</h3>
+                    <p class="price">免费 → Pro $19/月</p>
+                    <ul>
+                        <li>✅ 基础版免费</li>
+                        <li>Pro: $19/月</li>
+                        <li>无限项目</li>
+                        <li>优先支持</li>
+                    </ul>
+                </div>
+                <div class="pricing-card">
+                    <h3>Axolotl</h3>
+                    <p class="price">免费</p>
+                    <ul>
+                        <li>✅ 完全开源免费</li>
+                        <li>自托管</li>
+                        <li>社区支持</li>
+                    </ul>
+                </div>
+                <div class="pricing-card">
+                    <h3>LlamaFactory</h3>
+                    <p class="price">免费</p>
+                    <ul>
+                        <li>✅ 完全开源免费</li>
+                        <li>自托管</li>
+                        <li>中文社区</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta">
+            <h2>选择建议</h2>
+            <p>2026 年，LLM Fine-tuning 竞争程度低（28/100），是入局好时机。<strong>Unsloth</strong> 以 No-Code UI 和 70% VRAM 节省领先，适合新手。高级用户可选择 <strong>Axolotl</strong> 进行精细控制。</p>
+            <a href="https://github.com/unslothai/unsloth" target="_blank" class="btn">查看 Unsloth →</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 LLM Fine-tuning Tools Comparison | 数据来源：GitHub</p>
+            <p>Last Updated: 2026-03-28</p>
+        </div>
+    </footer>
+</body>
+</html>
